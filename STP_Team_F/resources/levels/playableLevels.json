@@ -1,0 +1,2463 @@
+[
+    {
+        "id":  0,
+        "description":  "Eine Quelle, ein Ziel",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  300,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  300.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  45.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  90.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  1,
+                                                            "weight":  45.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  2,
+                                                            "weight":  45.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  1,
+        "description":  "Eine Quelle, zwei Ziele",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  180,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  180.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  420,
+                          "elevation":  0,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  420.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  42.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  90.0,
+                                                             "y":  15.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  90.0,
+                                                             "y":  35.0,
+                                                             "elevation":  0
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  1,
+                                                            "weight":  42.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  2,
+                                                            "weight":  49.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  3,
+                                                            "weight":  49.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  2,
+        "description":  "Zwei Quellen, Kreuzung",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  144,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  144.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  456,
+                          "elevation":  0,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  456.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  144,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  144.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  456,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  456.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  12.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  0.0,
+                                                             "y":  38.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  45.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  90.0,
+                                                             "y":  12.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  90.0,
+                                                             "y":  38.0,
+                                                             "elevation":  0
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  2,
+                                                            "weight":  47.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  2,
+                                                            "weight":  47.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  3,
+                                                            "weight":  47.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  4,
+                                                            "weight":  47.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  3,
+        "description":  "Drei Farben, drei Ziele",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  120,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  120.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  300,
+                          "elevation":  0,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  300.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  480,
+                          "elevation":  0,
+                          "color":  "yellow",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  480.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  6,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  35.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  62.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  90.0,
+                                                             "y":  10.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  90.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                          {
+                                                              "id":  5,
+                                                              "x":  90.0,
+                                                              "y":  40.0,
+                                                              "elevation":  0
+                                                          }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  1,
+                                                            "weight":  35.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  2,
+                                                            "weight":  27.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  3,
+                                                            "weight":  32.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  4,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  5,
+                                                            "weight":  32.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  4,
+        "description":  "Erste Bruecke",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  180,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  180.0
+                      },
+                      {
+                          "x":  540,
+                          "y":  600,
+                          "elevation":  0,
+                          "color":  "green",
+                          "receivedCount":  0,
+                          "screenX":  540.0,
+                          "screenY":  600.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  420,
+                          "elevation":  0,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  420.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  180,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  180.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  420,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  420.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  15.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  0.0,
+                                                             "y":  35.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  35.0,
+                                                             "y":  15.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  35.0,
+                                                             "y":  35.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  58.0,
+                                                             "y":  25.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  5,
+                                                             "x":  45.0,
+                                                             "y":  45.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  6,
+                                                             "x":  45.0,
+                                                             "y":  50.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  7,
+                                                             "x":  90.0,
+                                                             "y":  15.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  8,
+                                                             "x":  90.0,
+                                                             "y":  35.0,
+                                                             "elevation":  0
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  2,
+                                                            "weight":  35.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  3,
+                                                            "weight":  35.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  7,
+                                                            "weight":  90.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  8,
+                                                            "weight":  90.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  4,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  4,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  5,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                          "startPointId":  5,
+                                                          "endPointId":  6,
+                                                          "weight":  28.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  5,
+        "description":  "Vier Farben, Hub",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  120,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  120.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  300,
+                          "elevation":  0,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  300.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  504,
+                          "elevation":  0,
+                          "color":  "yellow",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  504.0
+                      },
+                      {
+                          "x":  540,
+                          "y":  600,
+                          "elevation":  1,
+                          "color":  "green",
+                          "receivedCount":  0,
+                          "screenX":  540.0,
+                          "screenY":  600.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  180,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  180.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  50.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  420,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  420.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  50.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  15.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  0.0,
+                                                             "y":  35.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  30.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  55.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  70.0,
+                                                             "y":  10.0,
+                                                             "elevation":  0
+                                                         },
+                                                          {
+                                                              "id":  5,
+                                                              "x":  70.0,
+                                                              "y":  42.0,
+                                                              "elevation":  0
+                                                          },
+                                                          {
+                                                              "id":  6,
+                                                              "x":  45.0,
+                                                              "y":  38.0,
+                                                              "elevation":  1
+                                                          },
+                                                         {
+                                                             "id":  7,
+                                                             "x":  90.0,
+                                                             "y":  10.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  8,
+                                                             "x":  90.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                          {
+                                                              "id":  9,
+                                                              "x":  90.0,
+                                                              "y":  42.0,
+                                                              "elevation":  0
+                                                          },
+                                                         {
+                                                             "id":  10,
+                                                             "x":  45.0,
+                                                             "y":  50.0,
+                                                             "elevation":  1
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  2,
+                                                            "weight":  32.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  2,
+                                                            "weight":  32.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  3,
+                                                            "weight":  25.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  4,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  5,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  7,
+                                                            "weight":  20.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  8,
+                                                            "weight":  35.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  9,
+                                                            "weight":  20.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  6,
+                                                            "weight":  36.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  10,
+                                                            "weight":  18.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  6,
+        "description":  "Drei Quellen, vier Ziele",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  96,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  96.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  300,
+                          "elevation":  1,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  300.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  504,
+                          "elevation":  0,
+                          "color":  "yellow",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  504.0
+                      },
+                      {
+                          "x":  540,
+                          "y":  600,
+                          "elevation":  1,
+                          "color":  "green",
+                          "receivedCount":  0,
+                          "screenX":  540.0,
+                          "screenY":  600.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  120,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  120.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  50.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  480,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  480.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  10.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  0.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  0.0,
+                                                             "y":  40.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  25.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  52.0,
+                                                             "y":  25.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  5,
+                                                             "x":  70.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  6,
+                                                             "x":  72.0,
+                                                             "y":  42.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  7,
+                                                             "x":  90.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  8,
+                                                             "x":  90.0,
+                                                             "y":  25.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  9,
+                                                             "x":  90.0,
+                                                             "y":  42.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  10,
+                                                             "x":  45.0,
+                                                             "y":  50.0,
+                                                             "elevation":  1
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  3,
+                                                            "weight":  29.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  3,
+                                                            "weight":  25.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  3,
+                                                            "weight":  29.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  4,
+                                                            "weight":  27.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  5,
+                                                            "weight":  49.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  6,
+                                                            "weight":  51.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  7,
+                                                            "weight":  20.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  8,
+                                                            "weight":  38.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  9,
+                                                            "weight":  18.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  10,
+                                                            "weight":  26.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  7,
+        "description":  "Zwei Routen sortieren",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  96,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  96.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  240,
+                          "elevation":  1,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  240.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  384,
+                          "elevation":  1,
+                          "color":  "green",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  384.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  528,
+                          "elevation":  0,
+                          "color":  "yellow",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  528.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  144,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  144.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  456,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  456.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  3,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  12.0,
+                                                             "elevation":  0
+                                                         },
+                                                          {
+                                                              "id":  1,
+                                                              "x":  0.0,
+                                                              "y":  38.0,
+                                                              "elevation":  0
+                                                          },
+                                                          {
+                                                              "id":  13,
+                                                              "x":  0.0,
+                                                              "y":  25.0,
+                                                              "elevation":  0
+                                                          },
+                                                          {
+                                                              "id":  2,
+                                                              "x":  28.0,
+                                                              "y":  12.0,
+                                                              "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  28.0,
+                                                             "y":  38.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  48.0,
+                                                             "y":  25.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  5,
+                                                             "x":  70.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  6,
+                                                             "x":  70.0,
+                                                             "y":  44.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  7,
+                                                             "x":  75.0,
+                                                             "y":  20.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  8,
+                                                             "x":  75.0,
+                                                             "y":  32.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  9,
+                                                             "x":  90.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  10,
+                                                             "x":  90.0,
+                                                             "y":  20.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  11,
+                                                             "x":  90.0,
+                                                             "y":  32.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  12,
+                                                             "x":  90.0,
+                                                             "y":  44.0,
+                                                             "elevation":  0
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  2,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  3,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  13,
+                                                            "endPointId":  4,
+                                                            "weight":  48.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  4,
+                                                            "weight":  24.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  4,
+                                                            "weight":  24.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  5,
+                                                            "weight":  43.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  6,
+                                                            "weight":  43.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  7,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  8,
+                                                            "weight":  28.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  9,
+                                                            "weight":  20.0
+                                                        },
+                                                        {
+                                                            "startPointId":  7,
+                                                            "endPointId":  10,
+                                                            "weight":  15.0
+                                                        },
+                                                        {
+                                                            "startPointId":  8,
+                                                            "endPointId":  11,
+                                                            "weight":  15.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  12,
+                                                            "weight":  20.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  8,
+        "description":  "Komplexes Labyrinth",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  96,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  96.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  216,
+                          "elevation":  1,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  216.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  372,
+                          "elevation":  2,
+                          "color":  "green",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  372.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  528,
+                          "elevation":  0,
+                          "color":  "yellow",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  528.0
+                      },
+                      {
+                          "x":  540,
+                          "y":  600,
+                          "elevation":  2,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  540.0,
+                          "screenY":  600.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  96,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  96.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  504,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  4,
+                            "screenX":  0.0,
+                            "screenY":  504.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  0.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  0.0,
+                                                             "y":  42.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  24.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  42.0,
+                                                             "y":  18.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  5,
+                                                             "x":  42.0,
+                                                             "y":  34.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  6,
+                                                             "x":  65.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  7,
+                                                             "x":  68.0,
+                                                             "y":  18.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  8,
+                                                             "x":  68.0,
+                                                             "y":  31.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  9,
+                                                             "x":  66.0,
+                                                             "y":  44.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  10,
+                                                             "x":  90.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  11,
+                                                             "x":  90.0,
+                                                             "y":  18.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  12,
+                                                             "x":  90.0,
+                                                             "y":  31.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  13,
+                                                             "x":  90.0,
+                                                             "y":  44.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  14,
+                                                             "x":  45.0,
+                                                             "y":  50.0,
+                                                             "elevation":  2
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  3,
+                                                            "weight":  30.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  3,
+                                                            "weight":  24.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  3,
+                                                            "weight":  30.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  4,
+                                                            "weight":  19.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  5,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  6,
+                                                            "weight":  44.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  9,
+                                                            "weight":  46.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  7,
+                                                            "weight":  26.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  8,
+                                                            "weight":  26.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  14,
+                                                            "weight":  16.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  10,
+                                                            "weight":  25.0
+                                                        },
+                                                        {
+                                                            "startPointId":  7,
+                                                            "endPointId":  11,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  8,
+                                                            "endPointId":  12,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  9,
+                                                            "endPointId":  13,
+                                                            "weight":  24.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    },
+    {
+        "id":  9,
+        "description":  "Finales Farbnetz",
+        "sinks":  [
+                      {
+                          "x":  1080,
+                          "y":  84,
+                          "elevation":  0,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  84.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  216,
+                          "elevation":  1,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  216.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  360,
+                          "elevation":  2,
+                          "color":  "green",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  360.0
+                      },
+                      {
+                          "x":  1080,
+                          "y":  516,
+                          "elevation":  0,
+                          "color":  "yellow",
+                          "receivedCount":  0,
+                          "screenX":  1080.0,
+                          "screenY":  516.0
+                      },
+                      {
+                          "x":  540,
+                          "y":  0,
+                          "elevation":  2,
+                          "color":  "blue",
+                          "receivedCount":  0,
+                          "screenX":  540.0,
+                          "screenY":  0.0
+                      },
+                      {
+                          "x":  540,
+                          "y":  600,
+                          "elevation":  2,
+                          "color":  "red",
+                          "receivedCount":  0,
+                          "screenX":  540.0,
+                          "screenY":  600.0
+                      }
+                  ],
+        "sources":  [
+                        {
+                            "x":  0,
+                            "y":  96,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  5,
+                            "screenX":  0.0,
+                            "screenY":  96.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  50.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  300,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  5,
+                            "screenX":  0.0,
+                            "screenY":  300.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  80.0
+                                                      }
+                                                  ]
+                        },
+                        {
+                            "x":  0,
+                            "y":  504,
+                            "elevation":  0,
+                            "direction":  0.0,
+                            "spawnCount":  5,
+                            "screenX":  0.0,
+                            "screenY":  504.0,
+                            "vehicleSpawnQueue":  [
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  130.0,
+                                                          "name":  "Car",
+                                                          "acceleration":  15.0,
+                                                          "length":  4.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "red",
+                                                          "startSpeed":  70.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "yellow",
+                                                          "startSpeed":  50.0
+                                                      },
+                                                      {
+                                                          "speed":  110.0,
+                                                          "name":  "Bike",
+                                                          "acceleration":  30.0,
+                                                          "length":  2.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "green",
+                                                          "startSpeed":  80.0
+                                                      },
+                                                      {
+                                                          "speed":  80.0,
+                                                          "name":  "Truck",
+                                                          "acceleration":  8.0,
+                                                          "length":  8.0,
+                                                          "timeDiff":  1.0,
+                                                          "color":  "blue",
+                                                          "startSpeed":  50.0
+                                                      }
+                                                  ]
+                        }
+                    ],
+        "roadNetwork":  {
+                            "graph":  {
+                                          "points":  [
+                                                         {
+                                                             "id":  0,
+                                                             "x":  0.0,
+                                                             "y":  8.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  1,
+                                                             "x":  0.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  2,
+                                                             "x":  0.0,
+                                                             "y":  42.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  3,
+                                                             "x":  18.0,
+                                                             "y":  25.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  4,
+                                                             "x":  35.0,
+                                                             "y":  14.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  5,
+                                                             "x":  35.0,
+                                                             "y":  36.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  6,
+                                                             "x":  52.0,
+                                                             "y":  25.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  7,
+                                                             "x":  66.0,
+                                                             "y":  7.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  8,
+                                                             "x":  68.0,
+                                                             "y":  18.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  9,
+                                                             "x":  68.0,
+                                                             "y":  30.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  10,
+                                                             "x":  66.0,
+                                                             "y":  43.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  11,
+                                                             "x":  45.0,
+                                                             "y":  0.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  12,
+                                                             "x":  45.0,
+                                                             "y":  50.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  13,
+                                                             "x":  90.0,
+                                                             "y":  7.0,
+                                                             "elevation":  0
+                                                         },
+                                                         {
+                                                             "id":  14,
+                                                             "x":  90.0,
+                                                             "y":  18.0,
+                                                             "elevation":  1
+                                                         },
+                                                         {
+                                                             "id":  15,
+                                                             "x":  90.0,
+                                                             "y":  30.0,
+                                                             "elevation":  2
+                                                         },
+                                                         {
+                                                             "id":  16,
+                                                             "x":  90.0,
+                                                             "y":  43.0,
+                                                             "elevation":  0
+                                                         }
+                                                     ],
+                                          "edges":  [
+                                                        {
+                                                            "startPointId":  0,
+                                                            "endPointId":  3,
+                                                            "weight":  25.0
+                                                        },
+                                                        {
+                                                            "startPointId":  1,
+                                                            "endPointId":  3,
+                                                            "weight":  18.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  3,
+                                                            "weight":  25.0
+                                                        },
+                                                        {
+                                                            "startPointId":  2,
+                                                            "endPointId":  10,
+                                                            "weight":  66.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  4,
+                                                            "weight":  20.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  5,
+                                                            "weight":  20.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  6,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  6,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  3,
+                                                            "endPointId":  7,
+                                                            "weight":  52.0
+                                                        },
+                                                        {
+                                                            "startPointId":  4,
+                                                            "endPointId":  8,
+                                                            "weight":  34.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  9,
+                                                            "weight":  18.0
+                                                        },
+                                                        {
+                                                            "startPointId":  5,
+                                                            "endPointId":  10,
+                                                            "weight":  33.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  11,
+                                                            "weight":  26.0
+                                                        },
+                                                        {
+                                                            "startPointId":  6,
+                                                            "endPointId":  12,
+                                                            "weight":  26.0
+                                                        },
+                                                        {
+                                                            "startPointId":  7,
+                                                            "endPointId":  13,
+                                                            "weight":  24.0
+                                                        },
+                                                        {
+                                                            "startPointId":  8,
+                                                            "endPointId":  14,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  9,
+                                                            "endPointId":  15,
+                                                            "weight":  22.0
+                                                        },
+                                                        {
+                                                            "startPointId":  10,
+                                                            "endPointId":  16,
+                                                            "weight":  24.0
+                                                        }
+                                                    ]
+                                      },
+                            "vehicles":  [
+
+                                         ]
+                        }
+    }
+]
